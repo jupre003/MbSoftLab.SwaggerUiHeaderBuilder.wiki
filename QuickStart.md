@@ -1,6 +1,3 @@
-## Create custom HeadContent for SwaggerUi with SwaggerUiHeaderBuilder 
-
-
 ### Example:
 ```csharp 
            app.UseSwaggerUI(c =>
@@ -16,6 +13,25 @@
                                .ForHoverBgColor("#d66b00")
                                .ForHeaderFontColor("black")
                                .Build();
-               
             });
+```
+
+---
+
+## Available Fluent-Builder methods for building the HTML HeadContent
+ 
+```csharp 
+public interface ISwaggerUiHeaderBuilder
+    { 
+        public SwaggerUiHeaderBuilder();
+        public SwaggerUiHeaderBuilder AddCustomLink(string caption, Uri href);
+        public SwaggerUiHeaderBuilder ForHeaderBgColor(string value);
+        public SwaggerUiHeaderBuilder ForHeaderFontColor(string value);
+        public SwaggerUiHeaderBuilder ForHoverBgColor(string value);
+        public SwaggerUiHeaderBuilder ForHoverFontColor(string value);
+        public SwaggerUiHeaderBuilder ForImageSrc(string value);
+        public SwaggerUiHeaderBuilder ForTitel(string value);
+        public SwaggerUiHeaderBuilder ForVersion(string value);
+        public string Build();
+    }
 ```
